@@ -1,56 +1,64 @@
-# Welcome to your Expo app 👋
+# Expo Learning Lab
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Учебный проект для изучения **Expo SDK 56** и **React Native**. Каждая возможность экосистемы оформляется как изолированный эксперимент. Проект настроен для работы с **Cursor AI** как полноценным помощником в разработке.
 
-## Get started
+## Стек
 
-1. Install dependencies
+- Expo SDK 56 · React Native 0.85 · React 19
+- TypeScript (strict) · Expo Router · Reanimated 4
+- React Compiler · Typed Routes
 
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+## Быстрый старт
 
 ```bash
-npm run reset-project
+npm install
+npm start
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+| Команда | Действие |
+|---------|----------|
+| `npm start` | Dev server |
+| `npm run ios` | iOS Simulator |
+| `npm run android` | Android Emulator |
+| `npm run web` | Web |
+| `npm run lint` | ESLint |
+| `npm run start:mcp` | Dev server с локальным MCP |
 
-### Other setup steps
+## AI-агент в Cursor
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+Проект настроен по [официальному гайду Expo для Cursor](https://docs.expo.dev/agents/cursor/):
 
-## Learn more
+| Уровень | Файл | Назначение |
+|---------|------|------------|
+| Проект | [`AGENTS.md`](./AGENTS.md) | Архитектура, стиль, naming |
+| Паттерны | [`.cursor/skills/`](./.cursor/skills/) | Workflow для экспериментов |
+| Живые данные | [`.cursor/mcp.json`](./.cursor/mcp.json) | Expo MCP Server |
 
-To learn more about developing your project with Expo, look at the following resources:
+**Проверка настройки** — спроси агента:
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```
+Открой package.json и скажи, какую версию Expo SDK использует проект.
+```
 
-## Join the community
+## Подробное руководство
 
-Join our community of developers creating universal apps.
+Полная инструкция по работе с проектом, настройке MCP, добавлению экспериментов и публикации на GitHub:
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+**[docs/GUIDE.md](./docs/GUIDE.md)**
+
+## Структура
+
+```
+src/
+├── app/          # Маршруты Expo Router
+├── features/     # Учебные модули (эксперименты)
+├── components/   # UI-компоненты
+├── hooks/        # Хуки
+├── lib/          # Утилиты
+├── constants/    # Константы
+└── types/        # Типы
+```
+
+## Лицензия
+
+См. [LICENSE](./LICENSE).

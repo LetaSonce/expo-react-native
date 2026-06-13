@@ -8,7 +8,12 @@
     "scheme": "myapp",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "icon": "./assets/expo.icon"
+      "icon": {
+        "light": "./assets/expo.icon",
+        "dark": "./assets/expo.icon",
+        "tinted": "./assets/expo.icon"
+      },
+      "bundleIdentifier": "com.let0chk4.myapp"
     },
     "android": {
       "adaptiveIcon": {
@@ -17,7 +22,8 @@
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.let0chk4.myapp"
     },
     "web": {
       "output": "static",
